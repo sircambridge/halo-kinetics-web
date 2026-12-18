@@ -11,16 +11,6 @@ image: /assets/img/pair-violet.jpg
   </div>
 </section>
 
-<section id="demo" class="wrap">
-  <h2>See it in real hands</h2>
-  <p class="lede">All filmed with working prototypes, 2018 to 2019. The lights are the ring's own.</p>
-  <div class="clips">
-    {% for c in site.data.clips %}
-    <figure class="{{ c.shape }}">{% include clip.html file=c.file label=c.title %}<figcaption><b>{{ c.title }}</b> {{ c.text }}</figcaption></figure>
-    {% endfor %}
-  </div>
-</section>
-
 <section id="try" class="wrap try">
   <div class="try-ring"><canvas id="ring" width="900" height="900" tabindex="0" role="img" aria-label="Interactive ring. Drag it round, or use the left and right arrow keys, to spin it."></canvas></div>
   <div>
@@ -32,6 +22,16 @@ image: /assets/img/pair-violet.jpg
       <button type="button" data-mode="reverse" aria-pressed="false"><b>Reverse</b>Light runs against your spin.</button>
       <button type="button" data-mode="drift" aria-pressed="false"><b>Drift</b>Light circles slowly on its own.</button>
     </div>
+  </div>
+</section>
+
+<section id="demo" class="wrap">
+  <h2>See it in real hands</h2>
+  <p class="lede">All filmed with working prototypes, 2018 to 2019. The lights are the ring's own.</p>
+  <div class="clips">
+    {% for c in site.data.clips %}
+    <figure class="{{ c.shape }}">{% include clip.html file=c.file label=c.title %}<figcaption><b>{{ c.title }}</b> {{ c.text }}</figcaption></figure>
+    {% endfor %}
   </div>
 </section>
 
