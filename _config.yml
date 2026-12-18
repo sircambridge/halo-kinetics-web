@@ -2,10 +2,10 @@ title: Halo Kinetics
 tagline: Take light for a spin
 description: >-
   HALO is a ring of LEDs that senses how you move it. Spin it and the light spins with you.
-# GitHub Pages project site: https://<user>.github.io/halo-kinetics-web
-# With a custom domain, set url to it, set baseurl to "" and add a CNAME file.
-url: "https://sircambridge.github.io"
-baseurl: "/halo-kinetics-web"
+# Custom domain on GitHub Pages; the CNAME file must match it.
+# Without a custom domain, use url https://<user>.github.io and baseurl /halo-kinetics-web.
+url: "https://www.halokinetics.com"
+baseurl: ""
 lang: en
 
 # Links used across the site
