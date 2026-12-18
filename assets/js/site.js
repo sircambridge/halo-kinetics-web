@@ -21,6 +21,17 @@
     b.addEventListener('click', function () { dialog.showModal(); });
   });
 
+  // Patent drawings open larger; without this script the links open the picture itself
+  var zoom = document.getElementById('zoom');
+  document.querySelectorAll('[data-zoom]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var to = zoom.querySelector('img'); to.src = a.href; to.alt = a.querySelector('img').alt;
+      zoom.showModal();
+    });
+  });
+  zoom.addEventListener('click', function (e) { if (e.target.tagName !== 'BUTTON') zoom.close(); });
+
   // Interactive ring: 74 LEDs, three bands
   var cv = document.getElementById('ring');
   if (!cv) return;
