@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360">
+  <!-- Halo Kinetics mark, redrawn from the original artwork (design/reference/logo_mark.png):
+       three rings trailing one another, pale to solid brand blue -->
+  <circle cx="118" cy="205" r="78" fill="none" stroke="#D4E8FB" stroke-width="44"/>
+  <circle cx="186" cy="158" r="93" fill="none" stroke="#85BFF7" stroke-width="44" opacity="0.85"/>
+  <circle cx="252" cy="203" r="102" fill="none" stroke="#0380EF" stroke-width="46"/>
+</svg>

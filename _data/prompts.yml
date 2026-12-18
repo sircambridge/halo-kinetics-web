@@ -1,0 +1,4 @@
+- {said: "Switch P1 to the Molex connector and re-route", got: "The charging port swapped for another part, and the tracks around it redrawn.", part: Board}
+- {said: "let's let the user control the colors and speed and the band spacing around the ring", got: "Bluetooth firmware for the ESP32-C3, with every setting adjustable live.", part: Firmware}
+- {said: "Now start writing a flutter mobile app that is the client for this.", got: "The Halo Kinetics app, now in beta testing on iPhone.", part: App}
+- {said: "Can you try adding a tiny bit of elasticity to the demo ring position?", got: "The ring in the app springs back to centre when you let go.", part: App}

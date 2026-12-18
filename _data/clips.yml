@@ -1,0 +1,6 @@
+- {file: trails, shape: wide, title: Two rings in the dark, text: "Each ring reads its own motion, so a pair never looks the same twice."}
+- {file: festival, shape: tall, title: On the festival floor, text: "An early hand-made pair, out at night."}
+- {file: stage, shape: tall, title: On stage, text: "Performing with a single ring."}
+- {file: wall, shape: tall, title: Against a wall, text: "Turn it and the colours sweep the room."}
+- {file: spin, shape: half, title: One finger, text: "At full spin the LEDs blur into a solid band."}
+- {file: touch, shape: half, title: A gentle nudge, text: "Even a slow turn moves the light."}

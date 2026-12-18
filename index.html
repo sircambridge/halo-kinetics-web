@@ -1,0 +1,111 @@
+---
+layout: default
+image: /assets/img/pair-violet.jpg
+---
+<section class="hero">
+  {% include clip.html file="hero" label="A HALO ring spinning on a dark table, its lights shifting from blue to pink" %}
+  <div class="hero-copy">
+    <h1>Take light for a&nbsp;spin</h1>
+    <p>HALO is a ring of 74 LEDs with a motion sensor inside. Move it, and the light moves with you.</p>
+    <p class="actions">{% include buy.html %}<a class="btn" href="#demo">Watch it move</a></p>
+  </div>
+</section>
+
+<section id="demo" class="wrap">
+  <h2>See it in real hands</h2>
+  <p class="lede">All filmed with working prototypes, 2018 to 2019. The lights are the ring's own.</p>
+  <div class="clips">
+    {% for c in site.data.clips %}
+    <figure class="{{ c.shape }}">{% include clip.html file=c.file label=c.title %}<figcaption><b>{{ c.title }}</b> {{ c.text }}</figcaption></figure>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="try" class="wrap try">
+  <div class="try-ring"><canvas id="ring" width="900" height="900" tabindex="0" role="img" aria-label="Interactive ring. Drag it round, or use the left and right arrow keys, to spin it."></canvas></div>
+  <div>
+    <h2>Try it right here</h2>
+    <p class="lede">Drag the ring round. A gyro measures how fast it turns, and the pattern answers.</p>
+    <div class="modes" role="group" aria-label="Motion">
+      <button type="button" data-mode="follow" aria-pressed="true"><b>Follow</b>Light turns as you turn, stops when you stop.</button>
+      <button type="button" data-mode="momentum" aria-pressed="false"><b>Momentum</b>Light keeps going after you let go, then slows.</button>
+      <button type="button" data-mode="reverse" aria-pressed="false"><b>Reverse</b>Light runs against your spin.</button>
+      <button type="button" data-mode="drift" aria-pressed="false"><b>Drift</b>Light circles slowly on its own.</button>
+    </div>
+  </div>
+</section>
+
+<section class="photo"><img src="{{ '/assets/img/closeup.jpg' | relative_url }}" alt="Close view of two HALO rings glowing violet and blue" loading="lazy" width="1600" height="1068"></section>
+
+<section id="app" class="wrap app">
+  <div class="phones">
+    <div class="phone side"><img src="{{ '/assets/app/scenes.webp' | relative_url }}" alt="Scenes screen with ready-made looks: Original, Rave, Aurora, Ember, Rainbow and Ice" loading="lazy" width="780" height="1688"></div>
+    <div class="phone">{% include clip.html file="app" label="Screen recording of the app: spinning the on-screen ring and switching looks" %}</div>
+  </div>
+  <div>
+    <h2>Make it yours from your iPhone</h2>
+    <p class="lede">The Halo Kinetics app talks to the new Bluetooth ring. Changes show as you drag.</p>
+    <dl>
+      <dt>Colours</dt><dd>Pick up to four, or let them change with the direction you spin.</dd>
+      <dt>Bands</dt><dd>From 1 to 24 around the ring, as wide and as soft as you like.</dd>
+      <dt>Motion</dt><dd>Choose how the light answers, and how long it coasts.</dd>
+      <dt>Modes</dt><dd>Keep up to eight looks on the ring and step through them with its button, no phone needed.</dd>
+    </dl>
+    <p class="actions"><a class="btn btn-main" href="{{ site.testflight_url }}">Join the iPhone beta</a></p>
+    <p class="note">No ring yet? The app has a demo ring you can spin with your finger.</p>
+  </div>
+</section>
+
+<section id="making" class="wrap">
+  <h2>From tape to circuit board</h2>
+  <p class="lede">HALO began as parts taped to a throwing ring. Each version brought it closer to something you could hold, charge and spin.</p>
+  <ol class="protos">
+    {% for p in site.data.prototypes %}
+    <li><img src="{{ '/assets/img/' | append: p.img | relative_url }}" alt="{{ p.alt }}" loading="lazy"><p><span>{{ p.year }}</span><b>{{ p.title }}</b>{{ p.text }}</p></li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section id="patent" class="patent">
+  <div class="wrap">
+    <h2>On paper since 2018</h2>
+    <p class="lede">These drawings are from US provisional application 62/721,262, "Motion Controlled Light Pattern LED Disc", filed 22 August 2018.</p>
+    <div class="figs">
+      <figure><img src="{{ '/assets/img/patent-fig2.png' | relative_url }}" alt="Patent drawing of a hand holding the ring" loading="lazy"><figcaption>The ring, held at the rim.</figcaption></figure>
+      <figure><img src="{{ '/assets/img/patent-fig3.png' | relative_url }}" alt="Patent drawings of the circuit, an example pattern and the LED data format" loading="lazy"><figcaption>A motion sensor tells the controller how fast the ring turns.</figcaption></figure>
+      <figure><img src="{{ '/assets/img/patent-fig7.png' | relative_url }}" alt="Patent drawing of the light pattern shifting as the ring turns" loading="lazy"><figcaption>As the ring turns, the pattern's start point moves round it.</figcaption></figure>
+    </div>
+    <p class="note">A provisional application records an idea and its date. It is not a granted patent.</p>
+  </div>
+</section>
+
+<section id="vibe" class="wrap vibe">
+  <h2>Vibe manufacturing</h2>
+  <p class="lede">You may know vibe coding: describe what you want, and an AI agent writes the software. The latest HALO takes that all the way to hardware. Its circuit board, firmware and app were made by talking to one.</p>
+  <figure class="board">
+    <img src="{{ '/assets/img/pcb-v4-top.webp' | relative_url }}" alt="Top of the HALO V4 circuit board with a USB-C port in the middle and the Bluetooth module on the right" loading="lazy" width="1928" height="582">
+    <img src="{{ '/assets/img/pcb-v4-bottom.webp' | relative_url }}" alt="Underside of the HALO V4 circuit board with the motion sensor and charger" loading="lazy" width="1928" height="582">
+    <figcaption>HALO V4, top and underside, 70 × 20 mm. The large square on the right is the Bluetooth module, with its antenna along the edge. Computer render.</figcaption>
+  </figure>
+  <h3>Some of what was said, and what came back</h3>
+  <ul class="prompts">
+    {% for p in site.data.prompts %}
+    <li><q>{{ p.said }}</q><p><b>{{ p.part }}</b>{{ p.got }}</p></li>
+    {% endfor %}
+  </ul>
+  <div class="split">
+    <div><h3>The person decides</h3><p>What HALO should feel like, which parts to buy, what looks right and what to try again.</p></div>
+    <div><h3>The tools check</h3><p>The V4 board passes KiCad's design rule check with no errors. The firmware compiles, and every app test passes.</p></div>
+    <div><h3>Still to come</h3><p>V4 is a finished design, not yet a finished product. The next step is building the first boards and testing them in a real ring.</p></div>
+  </div>
+</section>
+
+<section id="buy" class="wrap">
+  <h2>Get a HALO</h2>
+  <p class="lede">Rechargeable over USB-C, about 25 cm across, controlled from your phone.</p>
+  <div class="products">
+    {% for p in site.data.products %}
+    <article><img src="{{ '/assets/img/' | append: p.img | relative_url }}" alt="{{ p.alt }}" loading="lazy"><div><h3>{{ p.name }}</h3><p>{{ p.text }}</p><p class="price">{{ p.price }}</p>{% include buy.html %}</div></article>
+    {% endfor %}
+  </div>
+</section>

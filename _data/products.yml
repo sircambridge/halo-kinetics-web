@@ -1,0 +1,3 @@
+# Placeholders: set real names, prices and checkout links before launch
+- {name: One ring, img: single.jpg, text: "One HALO and a USB-C cable.", price: "Price to come", alt: "One HALO ring lit blue and white"}
+- {name: A pair, img: pair-black.jpg, text: "Two HALOs, for two-handed flow.", price: "Price to come", alt: "Two HALO rings lit blue and pink"}

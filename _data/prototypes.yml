@@ -1,0 +1,5 @@
+- {img: proto-2018.jpg, year: "2018", title: Hand-wired, text: "LED strip, a hobby controller and a gyro board, taped to a throwing ring.", alt: "Small circuit boards piled inside a blue throwing ring"}
+- {img: pcb-v2.jpg, year: "2018", title: A board of its own, text: "Controller, gyro and charger on one narrow board.", alt: "Blue circuit board about 7 cm long"}
+- {img: bench-2019.jpg, year: "2019", title: On the bench, text: "Battery, board and LED strip fitted in a printed shell.", alt: "Open printed ring on a desk with a lit LED strip beside it"}
+- {img: pcb-2019.jpg, year: "2019", title: Board in the rim, text: "The board sits in a pocket on the inside of the ring.", alt: "Green circuit board fitted in a printed shell"}
+- {img: shells-2019.jpg, year: "2019", title: Two-part housing, text: "A base that holds everything and a lid that closes it.", alt: "Two halves of the ring housing side by side"}

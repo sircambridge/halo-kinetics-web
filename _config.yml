@@ -1,0 +1,21 @@
+title: Halo Kinetics
+tagline: Take light for a spin
+description: >-
+  HALO is a ring of LEDs that senses how you move it. Spin it and the light spins with you.
+# GitHub Pages project site: https://<user>.github.io/halo-kinetics-web
+# With a custom domain, set url to it, set baseurl to "" and add a CNAME file.
+url: "https://sircambridge.github.io"
+baseurl: "/halo-kinetics-web"
+lang: en
+
+# Links used across the site
+testflight_url: https://testflight.apple.com/join/c6Qc4A6B
+instagram_url: https://www.instagram.com/halokinetics
+facebook_url: https://www.facebook.com/halokinetics
+# Leave empty while the shop is a mockup. Set a checkout link to make every Buy now button live.
+buy_url: ""
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude: [README.md, NOTES.local.md, Gemfile, Gemfile.lock, vendor]
