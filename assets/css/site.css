@@ -35,6 +35,8 @@ figure{margin:0}figcaption{margin-top:12px;color:var(--muted);font-size:.95rem}f
 .clips .wide{grid-column:1/-1}.clips .wide .clip{aspect-ratio:16/9}.clips .half{grid-column:span 3}.clips .half .clip{aspect-ratio:3/2}
 .try{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,6vw,90px);align-items:center}
 #ring{width:100%;touch-action:none;cursor:grab;border-radius:50%}#ring:active{cursor:grabbing}
+main{overflow-x:clip} /* a tilted demo ring may reach past the screen edge */
+.motion{margin-top:24px}.motion p{margin:10px 0 0;font-size:.95rem;color:var(--muted)}
 .modes{display:grid;gap:10px;margin-top:30px}
 .modes button{min-height:48px;text-align:left;padding:13px 18px;border:1px solid var(--line);border-radius:14px;background:none;color:var(--muted);font:400 .95rem/1.45 Montserrat,sans-serif;cursor:pointer}
 .modes b{display:block;color:var(--fg);font-size:1.05rem}.modes button:hover{border-color:#59616f}.modes [aria-pressed=true]{border-color:var(--blue);background:#0a1b2e}
