@@ -1,6 +1,6 @@
 # Halo Kinetics web
 
-Marketing site for HALO, built with Jekyll for GitHub Pages. This is a mockup: the Buy now buttons are placeholders.
+Marketing site for HALO, built with Jekyll for GitHub Pages. The shop is not open: the main buttons lead to a waitlist form.
 
 ## Run it
 
@@ -20,6 +20,8 @@ Then open http://localhost:4000/
 | Links (TestFlight, social, checkout) | `_config.yml` |
 | Look | `assets/css/site.css` |
 | Spinning ring, video playback | `assets/js/site.js` |
+
+The waitlist form posts to Buttondown (`waitlist_url` in `_config.yml`). The contact address on the privacy page is set at the top of `privacy.html`.
 
 To open the shop, set `buy_url` in `_config.yml` and the prices in `_data/products.yml`.
 

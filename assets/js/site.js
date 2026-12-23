@@ -15,10 +15,11 @@
     clips.forEach(function (v) { seen.observe(v); });
   }
 
-  // Buy now placeholders
-  var dialog = document.getElementById('buy-dialog');
-  document.querySelectorAll('[data-buy]').forEach(function (b) {
-    b.addEventListener('click', function () { dialog.showModal(); });
+  // Waitlist: until waitlist_url is set, say so and send nothing
+  var wait = document.querySelector('.waitlist[data-closed]');
+  if (wait) wait.addEventListener('submit', function (e) {
+    e.preventDefault();
+    wait.querySelector('.wl-status').textContent = "The waitlist isn't open yet, so your email was not sent.";
   });
 
   // Patent drawings open larger; without this script the links open the picture itself

@@ -14,19 +14,14 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/brand/halo_mark.svg' | relative_url }}" alt="" width="40" height="36"><span><b>HALO</b> KINETICS</span></a>
-  <nav aria-label="Main"><a href="#demo">Demo</a><a href="#app">App</a><a href="#making">How it's made</a></nav>
-  <a class="btn btn-main btn-small" href="#buy">Buy now</a>
+  <nav aria-label="Main"><a href="{{ '/#demo' | relative_url }}">Demo</a><a href="{{ '/#app' | relative_url }}">App</a><a href="{{ '/#making' | relative_url }}">How it's made</a></nav>
+  {% include buy.html class=" btn-small" %}
 </header>
 <main id="main">{{ content }}</main>
 <footer>
   <p><b>HALO</b> KINETICS</p>
-  <p><a href="{{ site.instagram_url }}">Instagram</a><a href="{{ site.facebook_url }}">Facebook</a></p>
+  <p><a href="{{ site.instagram_url }}">Instagram</a><a href="{{ site.facebook_url }}">Facebook</a>{% if site.privacy_url != "" %}<a href="{{ site.privacy_url | relative_url }}">Privacy</a>{% endif %}</p>
 </footer>
-<dialog id="buy-dialog" aria-labelledby="buy-title">
-  <h2 id="buy-title">The shop isn't open yet</h2>
-  <p>This button is a placeholder. No order was placed and nothing was charged.</p>
-  <form method="dialog"><button class="btn btn-main">Close</button></form>
-</dialog>
 <dialog id="zoom" aria-label="Patent drawing"><img alt=""><form method="dialog"><button class="btn btn-main">Close</button></form></dialog>
 <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
 </body>

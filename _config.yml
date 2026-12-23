@@ -12,8 +12,12 @@ lang: en
 testflight_url: https://testflight.apple.com/join/c6Qc4A6B
 instagram_url: https://www.instagram.com/halokinetics
 facebook_url: https://www.facebook.com/halokinetics
-# Leave empty while the shop is a mockup. Set a checkout link to make every Buy now button live.
+# While this is empty, the main buttons say "Join the waitlist". Set a checkout link to turn them into "Buy now".
 buy_url: ""
+# Form address from the email signup service. While empty, the form says it isn't open and sends nothing.
+waitlist_url: https://buttondown.com/api/emails/embed-subscribe/Halokinetics
+# Privacy policy page, needed before collecting emails.
+privacy_url: /privacy/
 
 plugins:
   - jekyll-seo-tag

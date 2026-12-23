@@ -102,12 +102,21 @@ image: /assets/img/pair-violet.jpg
   </div>
 </section>
 
-<section id="buy" class="wrap">
-  <h2>Get a HALO</h2>
+<section id="waitlist" class="wrap">
+  <h2>{% if site.buy_url != "" %}Get a HALO{% else %}Be first to get a HALO{% endif %}</h2>
   <p class="lede">Rechargeable over USB-C, about 25 cm across, controlled from your phone.</p>
+  {% if site.buy_url == "" %}
+  <form class="waitlist" method="post" action="{{ site.waitlist_url }}"{% if site.waitlist_url == "" %} data-closed{% endif %}>
+    <input type="hidden" name="embed" value="1">
+    <label for="wl-email">Email</label>
+    <div><input id="wl-email" name="email" type="email" autocomplete="email" required><button class="btn btn-main" type="submit">Join the waitlist</button></div>
+    <p class="note">The new HALO is designed but not built yet, so there's no price or delivery date. We'll email you about its progress and when it goes on sale. Unsubscribe any time.{% if site.privacy_url != "" %} <a href="{{ site.privacy_url | relative_url }}">Privacy policy</a>{% endif %}</p>
+    <p class="wl-status" role="status"></p>
+  </form>
+  {% endif %}
   <div class="products">
     {% for p in site.data.products %}
-    <article><img src="{{ '/assets/img/' | append: p.img | relative_url }}" alt="{{ p.alt }}" loading="lazy"><div><h3>{{ p.name }}</h3><p>{{ p.text }}</p><p class="price">{{ p.price }}</p>{% include buy.html %}</div></article>
+    <article><img src="{{ '/assets/img/' | append: p.img | relative_url }}" alt="{{ p.alt }}" loading="lazy"><div><h3>{{ p.name }}</h3><p>{{ p.text }}</p>{% if site.buy_url != "" %}<p class="price">{{ p.price }}</p>{% include buy.html %}{% endif %}</div></article>
     {% endfor %}
   </div>
 </section>

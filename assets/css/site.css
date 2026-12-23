@@ -61,6 +61,8 @@ dl{margin:28px 0 0}dt{font-weight:700}dd{margin:2px 0 16px;color:var(--muted)}
 .prompts q{font-size:clamp(1.1rem,1.9vw,1.45rem);line-height:1.4;font-weight:300}
 .prompts p{color:var(--muted)}.prompts b{display:block;color:var(--mid);font-weight:500}
 .split{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}.split p{margin-top:10px;color:var(--muted)}
+.waitlist{margin-top:32px;max-width:640px}.waitlist label{display:block;font-weight:500;margin-bottom:8px}.waitlist div{display:flex;gap:10px}
+.waitlist input{flex:1;min-width:0;min-height:48px;padding:0 18px;border:1px solid #727c8d;border-radius:99px;background:var(--card);color:var(--fg);font:400 1rem Montserrat,sans-serif}.wl-status{min-height:1.6em;margin-top:10px;color:var(--mid)}
 .products{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
 .products article{background:var(--card);border-radius:20px;overflow:hidden}.products img{width:100%;aspect-ratio:16/10;object-fit:cover}
 .products article>div{padding:26px}.products h3{font-size:1.5rem}.products p{color:var(--muted);margin-top:8px}.products .price{color:var(--fg);margin-bottom:20px}
@@ -68,14 +70,18 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;paddin
 footer p:first-child{font-weight:300;letter-spacing:.16em}footer a{display:inline-block;padding:8px 0;margin-right:24px}
 dialog{max-width:440px;border:1px solid var(--line);border-radius:20px;background:var(--card);color:var(--fg);padding:32px}dialog::backdrop{background:rgba(0,0,0,.7)}
 dialog h2{font-size:1.6rem}dialog p{margin:14px 0 24px;color:var(--muted)}
+.legal h1{font-size:clamp(2.2rem,4vw,3.4rem)}.legal h2{font-size:1.5rem;margin-top:44px}.legal p{margin-top:14px}
 @media(max-width:820px){
 .top nav{display:none}
+.top{gap:12px}.brand{gap:9px;letter-spacing:.09em;font-size:.85rem}.brand img{width:34px;height:auto}.top .btn-small{padding:0 14px;font-size:.85rem}
 .hero{align-items:flex-end}.hero .clip{width:180%;right:-40%;top:31%}.hero-copy{padding:56svh 20px 44px}
 .try,.app,.split,.products{grid-template-columns:1fr}
 .clips{gap:28px 12px}.clips .tall{grid-column:span 3}.clips .tall:nth-child(4){grid-column:1/-1}.clips .tall:nth-child(4) .clip{aspect-ratio:1}.clips .half{grid-column:1/-1}
 .protos li,.protos li:nth-child(-n+2){grid-column:1/-1}
 .figs{grid-template-columns:1fr 1fr}
 .prompts li{grid-template-columns:1fr}.photo img{height:56vh}
+.waitlist div{flex-direction:column}.waitlist input{flex:none;width:100%}
 .phone.side{width:38vw;margin-right:-34px}.phone{border-width:7px;border-radius:38px}
 }
+@media(max-width:350px){.brand img{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
