@@ -21,6 +21,8 @@ Then open http://localhost:4000/
 | Look | `assets/css/site.css` |
 | Spinning ring, video playback | `assets/js/site.js` |
 
+Google Analytics is set by `analytics_id` in `_config.yml` and only runs on the published site. If you change what it collects, update `privacy.html`.
+
 The waitlist form posts to Buttondown (`waitlist_url` in `_config.yml`). The contact address on the privacy page is set at the top of `privacy.html`.
 
 To open the shop, set `buy_url` in `_config.yml` and the prices in `_data/products.yml`.

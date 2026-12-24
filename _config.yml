@@ -18,6 +18,8 @@ buy_url: ""
 waitlist_url: https://buttondown.com/api/emails/embed-subscribe/Halokinetics
 # Privacy policy page, needed before collecting emails.
 privacy_url: /privacy/
+# Google Analytics ID. Counts visits on the published site only, not local previews. Empty turns it off.
+analytics_id: G-JXGZQGD8KX
 
 plugins:
   - jekyll-seo-tag
